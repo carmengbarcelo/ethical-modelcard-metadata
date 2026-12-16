@@ -181,11 +181,3 @@ For detailed results, definitions, and methodological limitations, refer to the 
 Model Cards are third-party documents published by their respective authors on Hugging Face. Their availability on the Hub does not, by itself, establish permission to redistribute every document in a separate archive. **Any public release of `top20000_model_cards.zip` should follow a review of the applicable licenses, attribution requirements, and redistribution conditions.** Where redistribution is not authorized, the inventory and source-model identifiers can be retained without publishing the full texts.
 
 The generated extraction outputs and evaluation data should be distinguished from the underlying Model Card texts. No license for this repository or its contents is implied unless explicitly stated in a separate license file.
-
-## Citation
-
-If you use the schema, code, or data, please cite the accompanying manuscript:
-
-*Ethical Metadata from AI Model Cards: Schema Design, Extraction, and Coverage Analysis.* **Manuscript in preparation; bibliographic details and DOI will be added when available.**
-
-When using the original Model Card texts, also acknowledge their respective source repositories and authors, subject to their terms of use.

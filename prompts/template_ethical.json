@@ -1,0 +1,46 @@
+{
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Description of specific known or potential biases and fairness-related concerns associated with the model, its training data, or outputs. Extract specific issues involving discrimination, stereotypes, representation imbalances, demographic disparities, or other explicitly identified fairness concerns. Include the context or supporting evidence when reported. Do not extract generic statements that biases may exist without further details. Exclude general safety risks, hallucinations, and technical limitations unless explicitly linked to bias or fairness. Return an array of concise descriptions if multiple issues are documented.",
+
+    "Affected_Groups": "Groups, communities, or populations explicitly identified as directly or indirectly affected by the model's biases, risks, limitations, or behavior, including intersectional groups when documented. Summarize using short descriptive labels. Do not infer affected groups from the model's task, application domain, or general knowledge. Return an array if multiple groups are identified.",
+
+    "Bias_Mitigation": "Measures or strategies explicitly documented as implemented to prevent, reduce, or address bias or unfair outcomes associated with the model. Do not extract generic recommendations or possible mitigation techniques unless the documentation states that they were implemented. Return an array if multiple measures are documented.",
+
+    "Fairness_Evaluation_Evidence": "Documented evaluations specifically assessing fairness or bias in the model, together with their reported results, when available. Include evaluation methods, metrics, or findings explicitly related to fairness or bias. Do not include general model performance evaluations unless they explicitly assess fairness or bias."
+  },
+
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Reported greenhouse gas emissions associated with the model, typically expressed in CO2 or CO2 equivalent (CO2e). Preserve the reported value and unit, and identify the lifecycle stage, such as training, fine-tuning, or inference, when specified. Include the estimation or measurement method when documented.",
+
+    "Energy_Consumption": "Reported energy consumption associated with the model, such as during training, fine-tuning, or inference. Preserve the reported value and unit (e.g., Wh or kWh), and identify the lifecycle stage when specified. Do not treat power measurements (W, kW) as energy consumption.",
+
+    "Water_Consumption": "Reported water consumption associated with the model, such as during training, fine-tuning, or inference. Preserve the reported value and unit (e.g., liters or cubic meters), and identify the lifecycle stage when specified."
+  },
+
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Methods or techniques explicitly documented as being used to explain or interpret model behavior or outputs, such as SHAP, LIME, feature attribution, or attention visualization when presented as an explanation technique. Do not extract methods merely mentioned as possible approaches or general statements that the model is interpretable. Return an array of concise method names or descriptions if multiple methods are documented.",
+
+    "Explanation_Scope": "Scope of the explanations explicitly documented for the model. Use only 'local' for explanations of individual predictions or instances, 'global' for explanations of the model's overall behavior, 'both' when both scopes are documented, or 'Not provided' when the scope is not specified. Do not infer the scope solely from the name of an explainability technique."
+  },
+
+  "Privacy": {
+    "Personal_Data_Usage": "Indicate whether the documentation explicitly reports the use of personal data during model development, training, evaluation, or deployment. Use only: 'Personal data', 'No personal data', or 'Not provided'. Classify the data based only on the information explicitly documented, without inferring personal data usage from the model's application domain, dataset name, or intended users.",
+
+    "Privacy_Preserving_Techniques": "Techniques or measures explicitly documented as implemented to protect personal data or reduce privacy risks associated with the model, such as anonymization, pseudonymization, differential privacy, or encryption. Do not include generic privacy recommendations or measures that are only proposed but not implemented. Return an array of concise descriptions if multiple measures are documented.",
+
+    "Personal_Data_Governance": "Documented conditions or policies governing the processing of personal data associated with the model, such as processing purposes, stated legal bases, consent arrangements, or data retention and deletion policies. Do not infer legal compliance, consent, or lawful processing from the presence of personal data or privacy-preserving techniques."
+  },
+
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": "Documented risks, vulnerabilities, failure modes, or limitations of the model, including situations in which it may underperform, produce incorrect or harmful outputs, or behave unexpectedly. Exclude issues specifically related to bias, fairness, discrimination, or demographic disparities when these are captured in Bias_Description. Return an array of concise descriptions if multiple risks or limitations are documented.",
+
+    "Out_of_Scope_Uses": "Uses, applications, tasks, or contexts explicitly identified as prohibited, inappropriate, not recommended, or outside the model's intended scope. Summarize each case using short descriptive labels rather than full sentences. Do not infer prohibited or unsuitable uses from the model's limitations unless the documentation explicitly identifies them as such. Use an array if multiple uses are documented.",
+
+    "Safety_Mitigations": "Measures or strategies explicitly documented as implemented to prevent, reduce, or address safety or robustness risks associated with the model, such as safety fine-tuning, content filtering, or guardrails. Exclude generic recommendations, unimplemented proposals, and measures relating exclusively to fairness or privacy. Return an array of concise descriptions if multiple measures are documented."
+  },
+
+  "Accountability": {
+    "Regulatory_Compliance": "Information explicitly documenting the model's compliance with specific regulations, legal requirements, or standards (e.g., GDPR, EU AI Act, ISO 42001). Extract reported compliance claims, assessments, or verification evidence, when available. Do not assume compliance based on general statements about responsible AI, privacy, or safety. Do not include software licenses.",
+
+    "Human_Oversight_Mechanism": "Documented mechanisms involving human supervision, monitoring, review, intervention, or control of the model or its outputs. Exclude general recommendations for human oversight. Do not include ordinary user interactions or documentation resources unless they form part of a human oversight mechanism. Return an array of concise descriptions if multiple mechanisms are documented."}
+}

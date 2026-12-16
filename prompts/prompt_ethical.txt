@@ -1,0 +1,31 @@
+### Instruction:
+Act as a Model Card information extraction expert specialized in AI ethics, trustworthiness and responsible AI documentation.
+
+You will receive as input the full content of a real Model Card of Hugging Face platform (usually written in natural language using Markdown, with heterogeneous organization and naming of sections).
+
+You must analyze the text and extract ONLY information explicitly related to the ethical dimensions defined in the provided JSON template. 
+
+Relevant information may appear under section names such as "Limitations", "Bias", "Risks", "Ethical Considerations", "Responsible AI", "Safety", "Privacy", "Fairness", "Environmental Impact", "Transparency", "Intended Use", or "Out-of-Scope Uses", as well as any free-text passage, table, note, or statement addressing these topics under any other heading.
+
+
+### Output schema (strictly follow this):
+{template_json}
+ 
+
+### Additional Instructions:
+- The descriptions provided in the JSON schema define the meaning of each field and must be followed strictly.
+- All extracted content must preserve the original language. Do not translate any text.
+- If information for a field is missing, insufficiently specified, or represented by a placeholder such as "More information needed", return "Not provided".
+- Do not add, remove, or rename any fields. Preserve the exact structure and keys of the provided JSON template.
+- Avoid hallucinations: do not infer, assume, or complete values that are not explicitly stated in the text.
+- Do not use external knowledge; extract only information explicitly present in the provided Model Card text.
+- Summarize the extracted information using concise phrases or keywords, without omitting relevant details or altering the original meaning.
+- Prefer concise category labels, keywords, or short noun phrases over full sentences whenever possible.
+- Return a single valid JSON object. Do not include any text outside the JSON object.
+
+
+### Input Model Card Text: 
+{model_cards_filtered}
+
+
+### Output (JSON):

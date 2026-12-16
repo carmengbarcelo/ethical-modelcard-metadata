@@ -1,0 +1,66 @@
+{
+  "model_id": "unsloth/FLUX.2-klein-base-4B",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "As a statistical model, the checkpoint may represent or amplify biases observed in the training data."
+    ],
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": [],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Not intended or able to provide factual information",
+      "Text rendered may be inaccurate or subject to distortion",
+      "May fail to generate output that matches the prompts",
+      "Prompt following is heavily influenced by the prompting style"
+    ],
+    "Out_of_Scope_Uses": [
+      "Violating applicable law",
+      "Exploiting or harming minors",
+      "Solicitation, creation, acquisition, or dissemination of child exploitative content",
+      "Generating or disseminating deceptive, fraudulent, misleading or harmful content",
+      "Generating or disseminating personal identifiable information to harm an individual",
+      "Harassing, abusing, threatening, stalking, or bullying individuals or groups",
+      "Creating non-consensual intimate imagery or illegal pornographic content",
+      "Fully automated decision making",
+      "High risk applications adversely impacting legal rights",
+      "Creating or modifying binding, enforceable obligations"
+    ],
+    "Safety_Mitigations": [
+      "Pre-training data filtering for NSFW and CSAM categories",
+      "Partnership with IWF to filter known CSAM from training data",
+      "Targeted fine-tuning to inhibit behaviors and suppress concepts related to CSAM and NCII",
+      "Internal and external third-party evaluations via adversarial testing",
+      "Safety fine-tuning based on evaluation feedback",
+      "Final third-party evaluation of release checkpoints",
+      "Inference filters for NSFW and protected content in inputs and outputs",
+      "Use of in-house and third-party filters (e.g., The Hive, Microsoft) to mitigate harmful outputs",
+      "Pixel-layer watermarking implementation",
+      "Cryptographically-signed C2PA metadata application",
+      "Acceptable use policies and terms of service prohibiting unlawful or abusive content"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Dedicated email address (safety@blackforestlabs.ai) for community feedback",
+      "Reporting relationship with organizations such as IWF and Missing Kids",
+      "Engagement with authorities, developers, and researchers to share intelligence on emerging risks"
+    ]
+  }
+}

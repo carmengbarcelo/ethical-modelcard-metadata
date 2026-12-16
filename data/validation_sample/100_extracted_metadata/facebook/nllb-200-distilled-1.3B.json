@@ -1,0 +1,58 @@
+{
+  "model_id": "facebook/nllb-200-distilled-1.3B",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Heavy emphasis on African languages in low-resource language selection.",
+      "Potential for groups with lower levels of digital literacy to become vulnerable to misinformation or online scams due to improved access.",
+      "Risk of mistranslations having adverse impacts on individuals relying on translations for important decisions, particularly regarding health and safety."
+    ],
+    "Affected_Groups": [
+      "Communities with low-resource languages",
+      "African language communities",
+      "Groups with lower levels of digital literacy",
+      "Individuals relying on translations for health and safety decisions"
+    ],
+    "Bias_Mitigation": [
+      "Reflexive approach in technological development to prioritize human users and minimize risks",
+      "Strategies to handle data imbalances for high and low resource languages"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Reported in Section 8.8 (value not specified in text)",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Personal data",
+    "Privacy_Preserving_Techniques": [
+      "Data cleaning"
+    ],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Quality degradation when translating sequences longer than 512 tokens",
+      "Potential for mistranslations",
+      "Limited investigation on domains other than Wikimedia",
+      "Model may not capture variations in supported languages",
+      "Risk of misuse by bad actors for nefarious activities"
+    ],
+    "Out_of_Scope_Uses": [
+      "Production deployment",
+      "Domain specific texts (medical domain)",
+      "Domain specific texts (legal domain)",
+      "Document translation",
+      "Certified translations"
+    ],
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

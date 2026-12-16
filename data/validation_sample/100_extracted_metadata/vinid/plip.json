@@ -1,0 +1,56 @@
+{
+  "model_id": "vinid/plip",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Model has not been purposefully trained in or evaluated on any languages other than English, limiting its use to English language use cases."
+    ],
+    "Affected_Groups": [
+      "Non-English speakers"
+    ],
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [
+      "Data redistribution limited to Tweet IDs only",
+      "Exclusion of content apart from Tweet IDs"
+    ],
+    "Personal_Data_Governance": [
+      "Compliance with Twitter policy of data usage and sharing",
+      "Adherence to applicable laws, regulations, export control laws, and embargoes",
+      "Linkage to original posts ceases if the user deletes the original post"
+    ]
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Untested and unconstrained deployment in any use case is potentially harmful",
+      "High need for task specific testing due to variability of performance with different class taxonomies",
+      "Results are not intended to constitute medical advice or replace consultation with a qualified medical professional",
+      "No warranty or guarantee of accuracy, completeness, suitability, or usefulness"
+    ],
+    "Out_of_Scope_Uses": [
+      "Any deployed use case (commercial or non-commercial)",
+      "Image search in a constrained environment without thorough in-domain testing",
+      "Non-English language use cases",
+      "Medical advice or replacement of professional medical consultation"
+    ],
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": [
+      "Compliance with Twitter policy of data usage and sharing",
+      "Adherence to applicable laws, regulations, export control laws, and embargoes"
+    ],
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

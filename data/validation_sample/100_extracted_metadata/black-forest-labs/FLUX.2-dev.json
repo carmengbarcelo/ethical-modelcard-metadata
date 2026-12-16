@@ -1,0 +1,67 @@
+{
+  "model_id": "black-forest-labs/FLUX.2-dev",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Generation of unlawful content such as child sexual abuse material (CSAM)",
+      "Generation of nonconsensual intimate imagery (NCII)",
+      "Generation of NSFW content",
+      "Generation of IP-infringing content",
+      "Generation of gore",
+      "Defamatory or abusive uses of generated content"
+    ],
+    "Out_of_Scope_Uses": [
+      "Generation of unlawful content",
+      "Use of generated content for unlawful purposes",
+      "Use of generated content for defamatory purposes",
+      "Use of generated content for abusive purposes"
+    ],
+    "Safety_Mitigations": [
+      "Pre-training data filtering for NSFW and CSAM categories",
+      "Partnership with Internet Watch Foundation to filter known CSAM from training data",
+      "Targeted fine-tuning to inhibit behaviors and suppress concepts related to CSAM and NCII",
+      "Internal and external third-party evaluations via adversarial testing",
+      "Safety fine-tuning based on evaluation feedback",
+      "Input and output filters for NSFW and IP-infringing content",
+      "Manual review requirements under license terms",
+      "In-house and third-party filters (Hive, Microsoft) to prevent CSAM and NCII outputs",
+      "Adjustable filters for categories like gore",
+      "Pixel-layer watermarking implementation",
+      "Cryptographically-signed C2PA metadata for API outputs",
+      "Post-release monitoring for violative use patterns",
+      "Takedown requests for misuse",
+      "User banning for repeated policy violations",
+      "Reporting relationship with Internet Watch Foundation and National Center for Missing and Exploited Children"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Manual review processes required under license terms",
+      "Random verification of filters or manual review processes by model owners",
+      "Monitoring for patterns of violative use",
+      "User banning for intentional and repeated policy violations",
+      "Dedicated email address for community feedback on safety",
+      "Reporting relationship with authorities and organizations"
+    ]
+  }
+}

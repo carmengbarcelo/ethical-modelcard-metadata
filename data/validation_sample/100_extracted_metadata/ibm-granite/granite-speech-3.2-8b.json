@@ -1,0 +1,47 @@
+{
+  "model_id": "ibm-granite/granite-speech-3.2-8b",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Risks of bias and fairness associated with the use of Large Speech and Language Models."
+    ],
+    "Affected_Groups": [],
+    "Bias_Mitigation": [],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [],
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Misinformation",
+      "Autonomous decision-making",
+      "Higher inherent risks of triggering unwanted outputs in more general speech tasks",
+      "Adversarial inputs (mitigated by modular design compared to integrated models)"
+    ],
+    "Out_of_Scope_Uses": [
+      "Tasks that exclusively involve text-based input"
+    ],
+    "Safety_Mitigations": [
+      "Modular two-pass design limiting how audio inputs can influence the system",
+      "Echoing unfamiliar or malformed prompts to minimize adversarial input risks",
+      "Recommendation to use alongside Granite Guardian for risk detection and flagging"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Granite Guardian training includes human-annotated data"
+    ]
+  }
+}

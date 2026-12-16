@@ -1,0 +1,41 @@
+{
+  "model_id": "stabilityai/stable-fast-3d",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Model was not trained to be factual or true representations of people or events"
+    ],
+    "Out_of_Scope_Uses": [
+      "Generating factual or true representations of people",
+      "Generating factual or true representations of events"
+    ],
+    "Safety_Mitigations": [
+      "Safety-by-design approach",
+      "Responsible AI deployment approach",
+      "Safety mitigations implemented throughout development, pre-training, fine-tuning, and deployment"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

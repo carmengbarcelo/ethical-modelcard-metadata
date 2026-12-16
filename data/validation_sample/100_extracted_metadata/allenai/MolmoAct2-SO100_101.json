@@ -1,0 +1,55 @@
+{
+  "model_id": "allenai/MolmoAct2-SO100_101",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [
+      "interpretable intermediate outputs (adaptive depth map)"
+    ],
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Behavior may vary across embodiments, environments, and hardware configurations",
+      "Depth reasoning is disabled for this checkpoint",
+      "Discrete action inference requires a caller-provided action tokenizer not saved in the repository"
+    ],
+    "Out_of_Scope_Uses": [
+      "Deployment without careful validation of model outputs",
+      "Operation without human supervision",
+      "Operation outside a safely configured environment",
+      "Execution without emergency-stop mechanisms",
+      "Operation violating hardware manufacturer's safety guidelines",
+      "Actions exceeding training data bounds, robot controller limits, or task-specific safety constraints (speed, workspace, torque, contact force)"
+    ],
+    "Safety_Mitigations": [
+      "Validation of model outputs before deployment",
+      "Monitoring through interpretable intermediate outputs (adaptive depth map)",
+      "Simulation rollouts",
+      "Action limits",
+      "Bounding action space by training data, robot controller limits, and task-specific safety constraints",
+      "Use of appropriate emergency-stop mechanisms",
+      "Human supervision"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Human supervision"
+    ]
+  }
+}

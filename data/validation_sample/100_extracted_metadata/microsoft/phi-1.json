@@ -1,0 +1,57 @@
+{
+  "model_id": "microsoft/phi-1",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Potential biases stemming from unbalanced representation, stereotypes, or controversial opinions present in web and synthetic training data.",
+      "Model may generate responses reflecting biases or errors found in the training data."
+    ],
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Limited scope of packages in fine-tuning dataset (99.8% use only specific packages).",
+      "Potential replication of scripts found online.",
+      "Frequent generation of incorrect code.",
+      "Unreliable responses to alternate formats (Q&A, chat) and non-code tasks.",
+      "Limited natural language comprehension and common sense capabilities.",
+      "Potential introduction of security vulnerabilities including directory traversal, injection attacks, lack of input validation, insecure defaults, and failure in error handling.",
+      "Misunderstanding or oversimplifying user requirements leading to incomplete or insecure solutions."
+    ],
+    "Out_of_Scope_Uses": [
+      "Direct adoption for production coding tasks",
+      "General conversations",
+      "Demonstrating common sense like a general AI assistant",
+      "Non-code formats (Q&A, chat)"
+    ],
+    "Safety_Mitigations": [
+      "Recommendation to manually verify API uses for packages outside the fine-tuning dataset.",
+      "Recommendation to treat generated code as a starting point rather than a definitive solution.",
+      "Recommendation to thoroughly review, test, and verify generated code before deployment.",
+      "Recommendation to consult security experts or perform rigorous penetration testing."
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Manual verification of API uses recommended by users.",
+      "Thorough review, testing, and verification of generated code recommended before deployment.",
+      "Consultation with security experts recommended."
+    ]
+  }
+}

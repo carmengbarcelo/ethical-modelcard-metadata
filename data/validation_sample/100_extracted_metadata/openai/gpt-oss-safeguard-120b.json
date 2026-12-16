@@ -1,0 +1,50 @@
+{
+  "model_id": "openai/gpt-oss-safeguard-120b",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [
+      "Reasoned decisions (Chain of Thought)",
+      "Access to model's reasoning process"
+    ],
+    "Explanation_Scope": "local"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Model will not work correctly if not used with the harmony response format",
+      "Raw CoT is not intended for exposure to general users",
+      "Raw CoT is not intended for use cases outside of safety contexts"
+    ],
+    "Out_of_Scope_Uses": [
+      "Applications other than safety use cases",
+      "Exposure of Raw CoT to general users",
+      "Use cases outside of safety contexts"
+    ],
+    "Safety_Mitigations": [
+      "Trained and tuned for safety reasoning",
+      "Interprets user-provided safety policies",
+      "Configurable reasoning effort (low, medium, high)"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Incorporating user feedback via ROOST Model Community partnership",
+      "Jointly iterating on future releases with safety practitioners"
+    ]
+  }
+}

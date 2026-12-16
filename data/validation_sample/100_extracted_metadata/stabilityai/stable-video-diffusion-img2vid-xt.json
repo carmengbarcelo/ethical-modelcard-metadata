@@ -1,0 +1,65 @@
+{
+  "model_id": "stabilityai/stable-video-diffusion-img2vid-xt",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Faces and people in general may not be generated properly",
+      "Model was not trained to be factual or true representations of people or events"
+    ],
+    "Affected_Groups": [
+      "People",
+      "Faces"
+    ],
+    "Bias_Mitigation": [
+      "Training data filtering mitigations"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "~19,000kg CO2 eq. (training)",
+    "Energy_Consumption": "~64000 kWh (training)",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Usage data (upvotes/downvotes) solely used for improving Stability AI's future image/video models and services; no third-party access beyond Stability AI and maintainers of stablevideo.com"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Generated videos are rather short (<= 4sec)",
+      "Model does not achieve perfect photorealism",
+      "Model may generate videos without motion, or very slow camera pans",
+      "Model cannot be controlled through text",
+      "Model cannot render legible text",
+      "Faces and people in general may not be generated properly",
+      "Autoencoding part of the model is lossy"
+    ],
+    "Out_of_Scope_Uses": [
+      "Generating factual or true representations of people or events",
+      "Unlawful uses",
+      "Obscene uses",
+      "Misleading uses",
+      "Uses violating Stability AI's Acceptable Use Policy",
+      "Submitting initial images to bypass input filters to tease out offensive or inappropriate content"
+    ],
+    "Safety_Mitigations": [
+      "In-house NSFW filters for data sources",
+      "Third-party independent red-teaming services",
+      "Image-level watermarking enabled by default (imWatermark)",
+      "Training data filtering mitigations",
+      "Safety filtering checks on model inputs and outputs at stablevideo.com",
+      "Warnings issued on user-facing interfaces"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Human evaluation for model outputs and quality using third-party contractor platforms",
+      "Third-party independent red-teaming services"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "model_id": "ACE-Step/acestep-5Hz-lm-0.6B",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "The model eliminates biases inherent in external reward models or human preferences by relying solely on internal mechanisms for intrinsic reinforcement learning."
+    ],
+    "Affected_Groups": [],
+    "Bias_Mitigation": [
+      "Intrinsic reinforcement learning relying solely on the model's internal mechanisms to eliminate biases from external reward models or human preferences."
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [
+      "Chain-of-Thought (CoT) for synthesizing metadata, lyrics, and captions to guide the Diffusion Transformer."
+    ],
+    "Explanation_Scope": "local"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Weak copy melody capability in the 0.6B LM model variant.",
+      "Medium audio understanding and composition capability in the 0.6B and 1.7B LM model variants."
+    ],
+    "Out_of_Scope_Uses": [],
+    "Safety_Mitigations": [
+      "Training on a legally compliant dataset consisting of licensed data, royalty-free/no-copyright data, and synthetic data."
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": []
+  }
+}

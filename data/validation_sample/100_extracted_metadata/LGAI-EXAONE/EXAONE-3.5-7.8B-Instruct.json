@@ -1,0 +1,53 @@
+{
+  "model_id": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Biased responses may be generated, which are associated with age, gender, race, and so on.",
+      "Some problematic content may still be included in training data despite efforts to exclude biased information, potentially leading to undesirable responses."
+    ],
+    "Affected_Groups": [
+      "Groups associated with age",
+      "Groups associated with gender",
+      "Groups associated with race"
+    ],
+    "Bias_Mitigation": [
+      "Efforts made to exclude biased information from the training data"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [
+      "Efforts made to exclude personal information from the training data"
+    ],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Inappropriate answers may be generated, which contain personal, harmful or other inappropriate information.",
+      "Generated responses rely heavily on statistics from the training data, which can result in the generation of semantically or syntactically incorrect sentences.",
+      "Since the model does not reflect the latest information, the responses may be false or contradictory."
+    ],
+    "Out_of_Scope_Uses": [
+      "Malicious activities",
+      "Keying in illegal information",
+      "Creation of inappropriate outputs violating LG AI's ethical principles"
+    ],
+    "Safety_Mitigations": [
+      "Efforts made to exclude harmful information from the training data"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

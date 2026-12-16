@@ -1,0 +1,52 @@
+{
+  "model_id": "google/magenta-realtime-2",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Risk of impacting the economic and cultural landscape of music",
+      "Limitations in genre coverage",
+      "Generation of non-lexical vocal sounds and effects with specific prompting"
+    ],
+    "Affected_Groups": [
+      "Musicians",
+      "Music industry stakeholders"
+    ],
+    "Bias_Mitigation": [
+      "Prioritizing human-AI interaction in design",
+      "Terms of service prohibiting generation of outputs infringing rights of others",
+      "Training on primarily instrumental data"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Risk of impacting the economic and cultural landscape of music",
+      "Limitations in genre coverage",
+      "Generation of non-lexical vocal sounds and effects"
+    ],
+    "Out_of_Scope_Uses": [
+      "Generating content that infringes or violates the rights of others",
+      "Generating copyrighted content"
+    ],
+    "Safety_Mitigations": [
+      "Terms of service prohibiting generation of outputs infringing rights of others"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

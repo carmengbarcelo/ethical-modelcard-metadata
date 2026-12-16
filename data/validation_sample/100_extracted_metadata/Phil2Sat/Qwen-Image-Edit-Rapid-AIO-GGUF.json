@@ -1,0 +1,36 @@
+{
+  "model_id": "Phil2Sat/Qwen-Image-Edit-Rapid-AIO-GGUF",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Error 'mat1 and mat2 shapes cannot be multiplied...' if mmproj file is not placed next to the model file",
+      "Packaging VAE and text_encoder into GGUF is not possible ATM",
+      "Requires specific text encoder (Qwen2.5-VL-7B-Instruct-abliterated recommended) and VAE files"
+    ],
+    "Out_of_Scope_Uses": "Not provided",
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

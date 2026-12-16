@@ -1,0 +1,70 @@
+{
+  "model_id": "NCAIR1/Yoruba-ASR",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Some regional dialects may have varying accuracy levels",
+      "Applications that could discriminate based on dialectal variations",
+      "Reduced performance when mixing Yoruba with English (code-switching)",
+      "Limited training data for younger speakers (children's speech)"
+    ],
+    "Affected_Groups": [
+      "Speakers of regional Yoruba dialects",
+      "Younger speakers (children)",
+      "Speakers mixing Yoruba with English"
+    ],
+    "Bias_Mitigation": [
+      "Training data collected from speakers across Nigeria's 6 geopolitical zones to ensure geographic representation"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": [
+      "Users are strictly prohibited from using the model for unauthorized personal data scraping, collection, or profiling",
+      "Training data was either publicly available or government-approved for use"
+    ]
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Performance degrades with poor audio quality or excessive noise",
+      "Reduced performance when mixing Yoruba with English",
+      "Limited training data for younger speakers",
+      "Some regional dialects may have varying accuracy levels",
+      "May require fine-tuning for specialized domains",
+      "Context length limited to 30 seconds maximum per inference"
+    ],
+    "Out_of_Scope_Uses": [
+      "Mass surveillance or unauthorized monitoring",
+      "High-stakes applications without human oversight (legal, medical)",
+      "Applications that could discriminate based on dialectal variations",
+      "Discriminatory profiling or exclusionary practices",
+      "Disinformation, impersonation, or synthetic fraud",
+      "Military, intelligence, or weaponized deployment",
+      "Exploitative, harmful, or unlawful applications",
+      "Commercial or large-scale enterprise use exceeding 1000 active end-users"
+    ],
+    "Safety_Mitigations": [
+      "User license cap of 1000 active end-users for non-commercial use",
+      "Explicit prohibition of surveillance, discriminatory profiling, and weaponized deployment in Terms of Use",
+      "Requirement for human oversight in high-stakes applications"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Governance and oversight led by the Federal Ministry of Communications, Innovation, and Digital Economy in collaboration with the National Centre for Artificial Intelligence & Robotics (NCAIR)",
+      "Awarri Technologies acts as the technical maintainer and custodian",
+      "Requirement for human oversight in high-stakes applications (legal, medical)"
+    ]
+  }
+}

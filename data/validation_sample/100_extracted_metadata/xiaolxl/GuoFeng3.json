@@ -1,0 +1,53 @@
+{
+  "model_id": "xiaolxl/GuoFeng3",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Model outputs may produce similar faces (lack of facial diversity) in version 3.3 due to automatic screen modification features.",
+      "Model may generate red-eye problems in characters."
+    ],
+    "Affected_Groups": [
+      "Characters in generated images",
+      "Users generating full-body images"
+    ],
+    "Bias_Mitigation": [
+      "Fine-tuning and repair of portraits in version 3.1",
+      "Adjustment of overall painting style and reduction of overfitting in version 3.4 to allow more LoRA adjustments"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "No personal data",
+    "Privacy_Preserving_Techniques": [],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Facial collapse during full-body image generation",
+      "Red-eye problems in characters",
+      "Horizontal images may not be clear",
+      "Faces produced may be quite similar (version 3.3)",
+      "Graphics may appear gray if VAE is not selected correctly"
+    ],
+    "Out_of_Scope_Uses": [
+      "Training style models based on portraits of celebrities or public figures"
+    ],
+    "Safety_Mitigations": [
+      "Recommendation to add 'red eyes' to negative prompts",
+      "Recommendation to delete 'full body' keyword or use facial automatic repair plugin for facial collapse",
+      "Recommendation to reduce CFG if colors are too bright"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

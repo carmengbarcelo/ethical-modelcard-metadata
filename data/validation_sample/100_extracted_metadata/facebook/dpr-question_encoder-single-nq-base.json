@@ -1,0 +1,49 @@
+{
+  "model_id": "facebook/dpr-question_encoder-single-nq-base",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Predictions can include disturbing and harmful stereotypes across protected classes",
+      "Predictions can include disturbing and harmful stereotypes across identity characteristics",
+      "Predictions can include disturbing and harmful stereotypes across sensitive, social, and occupational groups",
+      "Model may propagate historical and current stereotypes"
+    ],
+    "Affected_Groups": [
+      "Protected classes",
+      "Identity characteristics groups",
+      "Sensitive groups",
+      "Social groups",
+      "Occupational groups"
+    ],
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Unknown",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Model was not trained to be factual or true representations of people or events",
+      "Predictions can include disturbing and harmful content"
+    ],
+    "Out_of_Scope_Uses": [
+      "Intentionally creating hostile or alienating environments for people",
+      "Generating factual or true representations of people or events"
+    ],
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

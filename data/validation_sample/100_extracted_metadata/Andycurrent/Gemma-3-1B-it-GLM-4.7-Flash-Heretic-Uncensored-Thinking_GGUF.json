@@ -1,0 +1,49 @@
+{
+  "model_id": "Andycurrent/Gemma-3-1B-it-GLM-4.7-Flash-Heretic-Uncensored-Thinking_GGUF",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Reduced refusal bias compared to default IT alignment",
+      "Minimal conversational filtering",
+      "Direct completion behavior"
+    ],
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": [],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": [],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Reduced refusal behavior compared to standard IT",
+      "No additional safety layers beyond those present in the base architecture",
+      "Minimal conversational filtering"
+    ],
+    "Out_of_Scope_Uses": [
+      "Deployment not following local laws and ethical guidelines"
+    ],
+    "Safety_Mitigations": [
+      "Users are responsible for system prompt controls"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": [
+      "Users are responsible for ensuring compliance with all applicable regulations",
+      "Deployment should follow local laws and ethical guidelines"
+    ],
+    "Human_Oversight_Mechanism": [
+      "Users are responsible for system prompt controls"
+    ]
+  }
+}

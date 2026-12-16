@@ -1,0 +1,53 @@
+{
+  "model_id": "KoreaPeter/ms-eff-gcvit-deepfake-b5-celeb-df-v2",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Significant performance drop (accuracy ~0.49, AUC ~0.72) when tested on the KoDF dataset (East-Asian faces) compared to the training dataset Celeb-DF-v2 (Western faces), indicating potential domain bias or lack of generalization across ethnic groups."
+    ],
+    "Affected_Groups": [
+      "East-Asian individuals",
+      "Western individuals"
+    ],
+    "Bias_Mitigation": [
+      "Not provided"
+    ],
+    "Fairness_Evaluation_Evidence": [
+      "Cross-dataset evaluation on KoDF (East-Asian) and FaceForensics++ (Western) showing lower accuracy and AUC compared to in-distribution Celeb-DF-v2 results."
+    ]
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [
+      "DeepFake Detection XAI (referenced via live demo link)"
+    ],
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Personal data",
+    "Privacy_Preserving_Techniques": [
+      "Not provided"
+    ],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Poor generalization to unseen domains (e.g., KoDF, FaceForensics++) resulting in near-random accuracy (~0.49-0.58) when trained only on Celeb-DF-v2."
+    ],
+    "Out_of_Scope_Uses": [
+      "Not provided"
+    ],
+    "Safety_Mitigations": [
+      "Not provided"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Not provided"
+    ]
+  }
+}

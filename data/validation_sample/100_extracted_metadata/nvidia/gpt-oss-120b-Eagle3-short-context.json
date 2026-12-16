@@ -1,0 +1,61 @@
+{
+  "model_id": "nvidia/gpt-oss-120b-Eagle3-short-context",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Model trained on data containing toxic language and societal biases originally crawled from the internet",
+      "Model may amplify biases and return toxic responses especially when prompted with toxic prompts"
+    ],
+    "Affected_Groups": [
+      "Adversely impacted groups (protected classes)"
+    ],
+    "Bias_Mitigation": [
+      "None"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "0.8075 tCO2e (Training)",
+    "Energy_Consumption": "2500 kWh (Training)",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": [
+      "Not provided"
+    ],
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "No personal data",
+    "Privacy_Preserving_Techniques": [
+      "Not provided"
+    ],
+    "Personal_Data_Governance": [
+      "Dataset reviewed before release",
+      "Data labeling complies with privacy laws",
+      "Provenance for all datasets used in training confirmed"
+    ]
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Model may generate inaccurate answers",
+      "Model may omit key information",
+      "Model may include irrelevant or redundant text",
+      "Model may produce socially unacceptable or undesirable text even without offensive prompts",
+      "Model may return toxic responses when prompted with toxic prompts"
+    ],
+    "Out_of_Scope_Uses": [
+      "Life critical applications"
+    ],
+    "Safety_Mitigations": [
+      "Principle of least privilege (PoLP) applied limiting access for dataset generation",
+      "Restrictions enforce dataset access during training",
+      "Adherence to dataset license constraints"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Not provided"
+    ]
+  }
+}

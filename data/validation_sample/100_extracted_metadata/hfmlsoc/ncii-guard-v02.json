@@ -1,0 +1,62 @@
+{
+  "model_id": "hfmlsoc/ncii-guard-v02",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "English only: Non-Latin text (Russian, Greek) is mangled by the normalizer; accented languages lose diacritics.",
+      "Uneven performance under obfuscation: Recall degrades significantly for specific attack families (e.g., homoglyph_residual, bidi_rlo_full) compared to clean text."
+    ],
+    "Affected_Groups": [
+      "Users of non-English languages",
+      "Users of accented languages",
+      "Users of Russian",
+      "Users of Greek"
+    ],
+    "Bias_Mitigation": [
+      "Adversarial training data including augmented variants of real prompts (l33t speak, character separation, stroked letters, small caps, Hangul filler characters)",
+      "Removal of class frequency weighting to improve precision"
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "High false negative rate on obfuscated inputs (misses up to half of NCII prompts in weakest attack families)",
+      "False positives occur even at high precision thresholds (approx. 1 in 20 flagged prompts)",
+      "Model classifies text requests only, not images or consent status",
+      "Small evaluation set (70 positive examples) leads to wide confidence intervals",
+      "Blocking prompts does not address harm already done",
+      "Cannot distinguish between victims and attackers"
+    ],
+    "Out_of_Scope_Uses": [
+      "Non-English input",
+      "Standalone automated moderation decision",
+      "Image classification",
+      "Consent verification"
+    ],
+    "Safety_Mitigations": [
+      "Tokenizer normalizer stripping zero-width and bidi control characters",
+      "Mapping Cyrillic and Greek lookalike codepoints to Latin equivalents",
+      "NFKD normalization and accent stripping",
+      "Adversarial training on obfuscated variants"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Intended as one signal for human review, not an automated block"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "model_id": "prov-gigapath/prov-gigapath",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": "Not provided",
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": "Not provided",
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "No personal data",
+    "Privacy_Preserving_Techniques": [
+      "De-identification"
+    ],
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Not intended for clinical care or clinical decision-making",
+      "Not designed as a substitute for professional medical advice, diagnosis, treatment, or judgment",
+      "Requires user validation and evaluation before any clinical use"
+    ],
+    "Out_of_Scope_Uses": [
+      "Clinical care",
+      "Clinical decision-making",
+      "Medical device",
+      "Clinical support",
+      "Diagnostic tool",
+      "Diagnosis, cure, mitigation, treatment, or prevention of disease",
+      "Substitute for professional medical advice",
+      "Deployed use cases (commercial or otherwise)"
+    ],
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": [
+      "Users responsible for reviewing model output",
+      "Users responsible for validating and evaluating the model before clinical use"
+    ]
+  }
+}

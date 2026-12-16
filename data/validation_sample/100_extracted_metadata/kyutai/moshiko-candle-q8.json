@@ -1,0 +1,51 @@
+{
+  "model_id": "kyutai/moshiko-candle-q8",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Bias towards certain domains and topics that are over-represented in the training data",
+      "Toxicity analysis shows behavior in the middle of existing models with respect to textual generation"
+    ],
+    "Affected_Groups": "Not provided",
+    "Bias_Mitigation": [
+      "Trained with safeguards to limit potential toxic usages",
+      "Trained to produce only one voice to avoid impersonation"
+    ],
+    "Fairness_Evaluation_Evidence": "Toxicity analysis performed; results indicate behavior is in the middle of existing models regarding textual generation"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Limited abilities for complex tasks",
+      "Cannot access tools",
+      "Capabilities are relatively limited",
+      "Sociotechnical limitations need time to be established"
+    ],
+    "Out_of_Scope_Uses": [
+      "Impersonating other people",
+      "Malicious use",
+      "Providing advice",
+      "Performing professional duties"
+    ],
+    "Safety_Mitigations": [
+      "Trained with safeguards to limit potential toxic usages",
+      "Trained to produce only one voice to avoid impersonation"
+    ]
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

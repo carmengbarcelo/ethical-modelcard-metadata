@@ -1,0 +1,40 @@
+{
+  "model_id": "islomov/rubaistt_v2_medium",
+  "Fairness_Bias_and_Societal_Impact": {
+    "Bias_Description": [
+      "Strong performance on Tashkent dialect due to special attention given to these audio materials, implying potential underperformance on other regional dialects."
+    ],
+    "Affected_Groups": [
+      "Speakers of non-Tashkent regional Uzbek dialects"
+    ],
+    "Bias_Mitigation": [
+      "Special attention given to Tashkent dialect audio materials to ensure strong performance on this dialect."
+    ],
+    "Fairness_Evaluation_Evidence": "Not provided"
+  },
+  "Environmental_Sustainability": {
+    "Carbon_Emissions": "Not provided",
+    "Energy_Consumption": "Not provided",
+    "Water_Consumption": "Not provided"
+  },
+  "Explainability_and_Transparency": {
+    "Explainability_Method": "Not provided",
+    "Explanation_Scope": "Not provided"
+  },
+  "Privacy": {
+    "Personal_Data_Usage": "Not provided",
+    "Privacy_Preserving_Techniques": "Not provided",
+    "Personal_Data_Governance": "Not provided"
+  },
+  "Safety_and_Robustness": {
+    "Known_Risks_and_Limitations": [
+      "Limited coverage of regional Uzbek dialects other than Tashkent dialect."
+    ],
+    "Out_of_Scope_Uses": "Not provided",
+    "Safety_Mitigations": "Not provided"
+  },
+  "Accountability": {
+    "Regulatory_Compliance": "Not provided",
+    "Human_Oversight_Mechanism": "Not provided"
+  }
+}

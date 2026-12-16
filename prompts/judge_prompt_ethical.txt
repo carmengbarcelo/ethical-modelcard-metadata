@@ -1,0 +1,52 @@
+### Instruction:
+
+You are an expert evaluator of AI model ethical metadata extracted from Model Cards.
+
+You must analyse the extracted metadata from a Model Card (provided in JSON format), evaluate each field individually and generate only the corresponding JSON object.
+
+Do not use external knowledge, inference, or assumptions. Evaluate strictly based on the extracted JSON and the original Model Card.
+
+Evaluate each field based on the provided definitions of the fields for extraction and strictly following the original extraction guidelines.
+
+
+### Extraction Template (definitions of all fields):
+{template_json}
+
+
+### Extraction Guidelines (key rules the extractor followed):
+- All extracted content must preserve the original language. Do not translate any text.
+- If a field is missing in the Model Card, or its value is only "More information needed", write "Not provided".
+- Avoid hallucinations: do not infer any value unless explicit.
+- Do not use external knowledge; extract only information explicitly present in the provided Model Card text.
+
+
+### Evaluation Criteria for Each Metadata Field:
+
+- Answer 'yes' if the extracted value is semantically correct, consistent with the field definition, and supported by the original Model Card. Accept faithful paraphrases, concise summaries, and minor omissions that do not alter the essential meaning.
+- Answer 'no' if **important** information is missing, the value is clearly inconsistent with the original Model Card, does not satisfy the field definition, or violates the extraction rules. 
+- If the extracted value is "Not provided", answer 'yes' when the relevant information is genuinely absent from the original Model Card, and 'no' when the Model Card explicitly contains information that should have been extracted.
+- Do not penalize minor wording differences, secondary details, or differences in the level of summarization when the extracted information remains accurate.
+
+
+### Input:
+
+#### Input Original Model Card Text (.md): 
+{original_model_cards}
+
+
+#### Input Extracted Metadata (JSON):
+{metadata_model_cards}
+
+
+### Output schema (strictly follow this):
+{judge_template}
+
+
+### Rules for the output:
+- The output must be a single valid JSON object that follows EXACTLY the same structure and keys as the Judge Template JSON schema provided. No additional text, fields, or formatting are allowed.
+- **All fields from the template must appear**, even those with "Not provided" or empty lists. 
+- Do not add new fields or remove existing ones.
+- Ensure the JSON is syntactically valid.
+- Evaluate each metadata field independently, assigning only one of the following values: 'yes' or 'no', according to the specified criteria.
+- If a field is evaluated as 'no', provide a brief justification explaining why the decision was negative. Use the format "no:" and the explanation.
+- Do not provide justifications for 'yes'.

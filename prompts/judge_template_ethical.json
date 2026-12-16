@@ -1,0 +1,53 @@
+{
+  "Fairness_Bias_and_Societal_Impact.Bias_Description": {
+    "correct": "yes/no"
+  },
+  "Fairness_Bias_and_Societal_Impact.Affected_Groups": {
+    "correct": "yes/no"
+  },
+  "Fairness_Bias_and_Societal_Impact.Bias_Mitigation": {
+    "correct": "yes/no"
+  },
+  "Fairness_Bias_and_Societal_Impact.Fairness_Evaluation_Evidence": {
+    "correct": "yes/no"
+  },
+  "Environmental_Sustainability.Carbon_Emissions": {
+    "correct": "yes/no"
+  },
+  "Environmental_Sustainability.Energy_Consumption": {
+    "correct": "yes/no"
+  },
+  "Environmental_Sustainability.Water_Consumption": {
+    "correct": "yes/no"
+  },
+  "Explainability_and_Transparency.Explainability_Method": {
+    "correct": "yes/no"
+  },
+  "Explainability_and_Transparency.Explanation_Scope": {
+    "correct": "yes/no"
+  },
+  "Privacy.Personal_Data_Usage": {
+    "correct": "yes/no"
+  },
+  "Privacy.Privacy_Preserving_Techniques": {
+    "correct": "yes/no"
+  },
+  "Privacy.Personal_Data_Governance": {
+    "correct": "yes/no"
+  },
+  "Safety_and_Robustness.Known_Risks_and_Limitations": {
+    "correct": "yes/no"
+  },
+  "Safety_and_Robustness.Out_of_Scope_Uses": {
+    "correct": "yes/no"
+  },
+  "Safety_and_Robustness.Safety_Mitigations": {
+    "correct": "yes/no"
+  },
+  "Accountability.Regulatory_Compliance": {
+    "correct": "yes/no"
+  },
+  "Accountability.Human_Oversight_Mechanism": {
+    "correct": "yes/no"
+  }
+}

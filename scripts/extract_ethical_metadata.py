@@ -46,7 +46,7 @@ DEFAULT_INPUT = PROJECT_ROOT / "top20000_huggingface" / "subsets" / "20k_model_c
 DEFAULT_OUTPUT = PROJECT_ROOT / "top20000_huggingface" / "extractions"
 PROMPTS_DIR = PROJECT_ROOT / "prompts"
 DEFAULT_MODEL = "Qwen/Qwen3.5-27B"
-DEFAULT_MAX_MEMORY = "36GiB,38GiB"  # Original two-GPU configuration on Lamarr.
+DEFAULT_MAX_MEMORY = "36GiB,38GiB"  # Original two-GPU configuration.
 
 
 def load_prompt(prompts_dir: Path = PROMPTS_DIR) -> tuple[str, str, dict[str, Any]]:
